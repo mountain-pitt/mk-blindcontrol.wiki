@@ -20,6 +20,7 @@ Welcome to the mk-blindcontrol wiki!
  **DISCOVERY SSDP** enabled for network discovery on Windows machines. Device will be listed in Network Devices allowing support information and directly connecting to device via File Explorer.
 
  **Home Assistant Auto Discovery** Auto generation YMAL for Home assistant discovery. See note below for template being implemented
+
 Openhab Auto Discovery Auto generation for Openhab platform. See note below for template.
 
 # GUI
@@ -39,9 +40,14 @@ Openhab Auto Discovery Auto generation for Openhab platform. See note below for 
 
    RESET Erase all settings, formats file system, restarts into AP setup mode.  Password =  password . (or password you changed to) .
               Username = admin.
+
    ALIGN This sets the servo motor to the correct OPEN position during initial install, use this after configuring other options , Swing  
             direction to close, motor
+
    LIMIT SET Set Open and Closed Limits via GUI slider.
+
    SAVE Save settings, and also force publish Auto Discovery if enabled.
+
    FILE MANAGER. Upload and download config files and device state data files.
+
    SETUP Configure settings such as MQTT topic, Controller Name, Speed, Swing direction etc.
