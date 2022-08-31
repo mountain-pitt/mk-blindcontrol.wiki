@@ -29,8 +29,7 @@ Openhab Auto Discovery Auto generation for Openhab platform. See note below for 
    
  # FIRMWARE UPGRADE
 
-    MANUAL
- User Downloads from Repository and uploads via file manager.
+    MANUAL User Downloads from Repository and uploads via file manager.
 
     AUTO Automatically Download and install via OTA Server as setup in configuration OTAAuto path. Manual Reboot required.
 
