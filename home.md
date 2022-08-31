@@ -103,3 +103,17 @@ Openhab Auto Discovery Auto generation for Openhab platform. See note below for 
           Battery check in Sec Checks Battery State monitor for cap discharge times.
 
  **Telemetry Update period** Time in seconds for Telemetry reporting. 
+
+# MQTT Management commands :
+
+    Topic cmnd/< Device Base Topic >/Restartwith payload 1 Will restart the controller. Eg cmnd/BlindControl2/Restart  payload 1
+    Topic cmnd/< Device Base Topic >/upgrade with payload 1 Will download and install firmware from the OTA Server. Eg cmnd/BlindControl2/upgrade  payload 1. Note Reboot is automatically initiated.
+    Topic cmnd/< Device Base Topic >/SPEED with payload SLOW or FAST will change the speed of the blind and save the new setting. Eg cmnd/BlindControl2/SPEED  payload SLOW
+
+The TASMOTA global topic can be used for Restart and upgrade functions
+
+cmnd/tasmotas/Restart payload 1 . Will restart all devices with tasmota firmware
+
+cmnd/tasmotas/upgrade payload 1 . Will upgrade all tasmota devices
+
+cmnd/< Device Base Topic >/Config payload Set . Will broadcast Auto Discovery Home Assistant 
