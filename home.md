@@ -56,46 +56,45 @@ Openhab Auto Discovery Auto generation for Openhab platform. See note below for 
 
 # CONFIGURATION
 
-    **Host Device Name** The name of the controller, also will be the ID shown in network. Eg.  BlindControl1.
+  Host Device Name The name of the controller, also will be the ID shown in network. Eg.  BlindControl1.
 
-    **Device Friendly Name** Device Friendly Name eg. Kitchen Blind
+   Device Friendly Name Device Friendly Name eg. Kitchen Blind
 
-    **Device Unique Name **Device Friendly Name auto converted eg kitchen_blind
+    Device Unique Name Device Friendly Name auto converted eg kitchen_blind
 
-    **MQTT Server** MQTT server address. Eg 192.168.0.100.
+   MQTT Server MQTT server address. Eg 192.168.0.100.
 
-    **Device MQTT Topic**. Device topic for scribing to MQTT. Eg BlindControl1. This can be different to Host name. such as kitchen blind.
+  Device MQTT Topic. Device topic for scribing to MQTT. Eg BlindControl1. This can be different to Host name. such as kitchen blind.
 
-    **MQTT Port** TCP port for MQTT Server connection. Eg 1883
+   MQTT Port TCP port for MQTT Server connection. Eg 1883
 .
-    **MQTT User ID** user id to connect to MQTT Server
+   MQTT User ID user id to connect to MQTT Server
 
-    **MQTT Password** to connect to MQTT Server if enabled.
+   MQTT Password to connect to MQTT Server if enabled.
 
-    **MQTT Authentication** Set to TRUE if password required.
+    MQTT Authentication Set to TRUE if password required.
 
-    **Admin Password** to access certain functions that are protected. Default is password. Can be changed in setup.
+  Admin Password to access certain functions that are protected. Default is password. Can be changed in setup.
 
-    **OTAAuto path** URL path to firmware mk-blindcontrol.bin can be your own OTA Server or REPO Server. http://mountaineagle-technologies.com.au/tasmota/mk-blindcontrol.bin
+ OTAAuto path URL path to firmware mk-blindcontrol.bin can be your own OTA Server or REPO Server. http://mountaineagle-technologies.com.au/tasmota/mk-blindcontrol.bin
 
-     **Blind Speed** blind opens and closes, SLOW or FAST.
+  Blind Speed blind opens and closes, SLOW or FAST.
 
-    **Motor Installed Side** Position the servo motor is installed. LEFT or RIGHT.
+   Motor Installed Side Position the servo motor is installed. LEFT or RIGHT.
 
-    **Swing Direction** To Close From the open position the direction to close. UP or DOWN.
+   Swing Direction To Close From the open position the direction to close. UP or DOWN.
 
-    **Open Limit** Open limit set position.
+    Open Limit Open limit set position.
 
-    **Closed Limit** Closed limit set position.
+    Closed Limit Closed limit set position.
 
-    **Weight Slip Correction** Blind will go from closed state to open before repositioning to intermediate range between 40 and 60 percent open. This is due to mechanical slip during weight transfer in this range. Default is on. Off will give incorrect positioning. Eg 45 degrees would be 60-70 degrees.
+    Weight Slip Correction Blind will go from closed state to open before repositioning to intermediate range between 40 and 60 percent open. This is due to mechanical slip during weight transfer in this range. Default is on. Off will give incorrect positioning. Eg 45 degrees would be 60-70 degrees.
 
-    **Auto Discovery** Enable for discovery YMAL generation into Home Assistant and Openhab .    ENABLED-BASIC, ENABLED-TILT, DISABLED. See notes
+    Auto Discovery Enable for discovery YMAL generation into Home Assistant and Openhab .    ENABLED-BASIC, ENABLED-TILT, DISABLED. See notes
 
-    **Remote Button Connected** Enable if remote push button connected for manual control. Default NO. (Requires hardware modification).
+    Remote Button Connected Enable if remote push button connected for manual control. Default NO. (Requires hardware modification).
 
-    **Battery System ** Enable if device running on Battery/Solar setup, this is in Development stage. Default is NO. If YES the following will need Entering.
-
+    Battery System Enable if device running on Battery/Solar setup, this is in Development stage. Default is NO. If YES the following will need Entering.
 
           Battery Capacity mAh Battery capacity in mAh eg.3600.
 
