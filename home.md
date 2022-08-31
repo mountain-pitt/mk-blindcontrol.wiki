@@ -1,6 +1,6 @@
-Welcome to the mk-blindcontrol wiki!
+Welcome to the mk-blindcontrol V8 wiki!
 
-
+MKSMARTHOUSE V2 Blind Control Kit 
 ![images1](https://user-images.githubusercontent.com/47653761/187600373-64eb039c-cc7e-43e5-8bb4-e54cc5ee2cd6.jpg)
 
 # FEATURES 
