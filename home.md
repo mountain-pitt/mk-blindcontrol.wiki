@@ -119,3 +119,49 @@ cmnd/tasmotas/Restart payload 1 . Will restart all devices
 cmnd/tasmotas/upgrade payload 1 . Will upgrade all devices
 
 cmnd/< Device Base Topic >/Config payload Set . Will broadcast Auto Discovery Home Assistant 
+
+
+# Home Assistant Auto Discovery  with TILT
+platform = "mqtt";
+
+~ = _identifier;   Friendly converted. E.g. Kitchen Blind >> kitchen_blind
+
+name = Friendly Name;   e.g. Kitchen Blind
+
+unique_id = _identifier;   e.g kitchen_blind
+
+command_topic = "cmnd/"+_identifier+"/POWER";
+
+state_topic =  "stat/"+_identifier+"/STATE";
+
+availability_topic = "tele/"+_identifier+"/LWT";
+
+retain = false;
+
+payload_open = "0";
+
+payload_close = "100";
+
+payload_stop = "STOP";
+
+state_open = "0";      
+
+state_closed = "100";   
+
+payload_available = "Online";
+
+payload_not_available = "Offline";
+
+tilt_command_topic = "cmnd/"+_identifier+"/tilt";
+
+tilt_status_topic = "stat/"+_identifier+"/tilt-state";
+
+tilt_min = 0;
+
+tilt_max = 100;
+
+tilt_closed_value = 0;
+
+tilt_opened_value = 100;
+
+device_class = "blind";
