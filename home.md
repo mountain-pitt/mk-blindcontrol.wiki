@@ -25,18 +25,23 @@ Openhab Auto Discovery Auto generation for Openhab platform. See note below for 
 # GUI
 
     Username and Password required for some options. Username, it will be admin. And Password will be password. Password can be changed in SETUP.
-    FIRMWARE.
+   
+ # FIRMWARE UPGRADE
 
-1.      MANUAL. User Downloads from Repository and uploads via file manager.
+    **MANUAL.**
+ User Downloads from Repository and uploads via file manager.
 
-2.      AUTO Automatically Download and install via OTA Server as setup in configuration OTAAuto path. Manual Reboot required.
+    **AUTO** Automatically Download and install via OTA Server as setup in configuration OTAAuto path. Manual Reboot required.
 
-3.      CHECK Connects to Repository Server for latest release and advises of installed version, release version and upgrade impact.
+    **CHECK** Connects to Repository Server for latest release and advises of installed version, release version and upgrade impact.
 
-    REBOOT. Restart controller via GUI .
-    RESET. Erase all settings, formats file system, restarts into AP setup mode.  Password =  password . (or password you changed to) . Username = admin.
-    ALIGN. This sets the servo motor to the correct OPEN position during initial install, use this after configuring other options , Swing direction to close, motor
-    LIMIT SET. Set Open and Closed Limits via GUI slider.
-    SAVE. Save settings, and also force publish Auto Discovery if enabled.
-    FILEMANAGER. Upload and download config files and device state data files.
-    SETUP. Configure settings such as MQTT topic, Controller Name, Speed, Swing direction etc.
+    **REBOOT**. Restart controller via GUI .
+
+    **RESET**. Erase all settings, formats file system, restarts into AP setup mode.  Password =  password . (or password you changed to) .
+              Username = admin.
+    **ALIGN**. This sets the servo motor to the correct OPEN position during initial install, use this after configuring other options , Swing  
+            direction to close, motor
+    **LIMIT SET**. Set Open and Closed Limits via GUI slider.
+    **SAVE**. Save settings, and also force publish Auto Discovery if enabled.
+    **FILEMANAGER**. Upload and download config files and device state data files.
+    **SETUP**. Configure settings such as MQTT topic, Controller Name, Speed, Swing direction etc.
