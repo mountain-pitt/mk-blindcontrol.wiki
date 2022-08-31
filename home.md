@@ -54,7 +54,8 @@ Openhab Auto Discovery Auto generation for Openhab platform. See note below for 
 
    **SETUP** Configure settings such as MQTT topic, Controller Name, Speed, Swing direction etc.
 
-# CONFIGURATION:
+# CONFIGURATION
+
 
     **Host Device Name** The name of the controller, also will be the ID shown in network. Eg.  BlindControl1.
 
@@ -94,7 +95,7 @@ Openhab Auto Discovery Auto generation for Openhab platform. See note below for 
 
     **Remote Button Connected** Enable if remote push button connected for manual control. Default NO. (Requires hardware modification).
 
-    **Battery System **Enable if device running on Battery/Solar setup, this is in Development stage. Default is NO. If YES the following will need Entering.
+    **Battery System ** Enable if device running on Battery/Solar setup, this is in Development stage. Default is NO. If YES the following will need Entering.
 
 
           Battery Capacity mAh Battery capacity in mAh eg.3600.
