@@ -114,8 +114,8 @@ Openhab Auto Discovery Auto generation for Openhab platform. See note below for 
 
 The TASMOTA global topic can be used for Restart and upgrade functions
 
-cmnd/tasmotas/Restart payload 1 . Will restart all devices with tasmota firmware
+cmnd/tasmotas/Restart payload 1 . Will restart all devices 
 
-cmnd/tasmotas/upgrade payload 1 . Will upgrade all tasmota devices
+cmnd/tasmotas/upgrade payload 1 . Will upgrade all devices
 
 cmnd/< Device Base Topic >/Config payload Set . Will broadcast Auto Discovery Home Assistant 
