@@ -2,8 +2,9 @@ Welcome to the mk-blindcontrol V8 wiki!
 
 Original MKSMARTHOUSE V2 Blind Control Kit 
 ![images1](https://user-images.githubusercontent.com/47653761/187600373-64eb039c-cc7e-43e5-8bb4-e54cc5ee2cd6.jpg)
+For Installation and supply of kits including videos visit [MK SMARTHOUSE](https://www.mksmarthouse.com/)
 
-# V8 FEATURES 
+# FEATURES 
  **GUI** integration for setup, firmware upgrade, resetting, changing settings on the Fly.
 
  **TASMOTA MQTT**  format and control option standards.
