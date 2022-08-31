@@ -56,7 +56,6 @@ Openhab Auto Discovery Auto generation for Openhab platform. See note below for 
 
 # CONFIGURATION
 
-
     **Host Device Name** The name of the controller, also will be the ID shown in network. Eg.  BlindControl1.
 
     **Device Friendly Name** Device Friendly Name eg. Kitchen Blind
