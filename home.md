@@ -31,9 +31,9 @@ Openhab Auto Discovery Auto generation for Openhab platform. See note below for 
     **MANUAL.**
  User Downloads from Repository and uploads via file manager.
 
-    **AUTO** Automatically Download and install via OTA Server as setup in configuration OTAAuto path. Manual Reboot required.
+    ****AUTO**** Automatically Download and install via OTA Server as setup in configuration OTAAuto path. Manual Reboot required.
 
-    **CHECK** Connects to Repository Server for latest release and advises of installed version, release version and upgrade impact.
+    ****CHECK**** Connects to Repository Server for latest release and advises of installed version, release version and upgrade impact.
 
     **REBOOT**. Restart controller via GUI .
 
