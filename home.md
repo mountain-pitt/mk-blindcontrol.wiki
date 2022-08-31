@@ -165,3 +165,36 @@ tilt_closed_value = 0;
 tilt_opened_value = 100;
 
 device_class = "blind";
+
+# Home Assistant Auto Discovery  BASIC
+platform = "mqtt";
+
+~ = _identifier;     
+
+name = Friendly Name;
+
+unique_id = _identifier;
+
+command_topic = "cmnd/"+_identifier+"/POWER";
+
+state_topic =  "stat/"+_identifier+"/STATE";
+
+availability_topic = "tele/"+_identifier+"/LWT";
+
+retain = false;
+
+payload_open = "0";
+
+payload_close = "100";
+
+payload_stop = "STOP";
+
+state_open = "0";      
+
+state_closed = "100";   
+
+payload_available = "Online";
+
+payload_not_available = "Offline";
+
+device_class = "blind";
