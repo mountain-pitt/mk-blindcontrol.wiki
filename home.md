@@ -7,8 +7,6 @@ For Installation and supply of kits including videos visit [MK SMARTHOUSE](https
 # FEATURES 
  **GUI** integration for setup, firmware upgrade, resetting, changing settings on the Fly.
 
-![Screenshot 2022-09-01 at 08-32-18 File MK-BlindControl](https://user-images.githubusercontent.com/47653761/187796683-466d3955-68dd-4368-ba30-7e331b54637a.png)
-
  **TASMOTA MQTT**  format and control option standards.
 
  **TELEMENTRY**. JSON format on controller. SSID, signal information, servo position etc.
@@ -32,7 +30,7 @@ Openhab Auto Discovery Auto generation for Openhab platform. See note below for 
 # GUI
 
     Username and Password required for some options. Username, it will be admin. And Password will be password. Password can be changed in SETUP.
-   
+  ![Screenshot 2022-09-01 at 08-32-18 File MK-BlindControl](https://user-images.githubusercontent.com/47653761/187796683-466d3955-68dd-4368-ba30-7e331b54637a.png) 
  # FIRMWARE UPGRADE
 
     MANUAL User Downloads from Repository and uploads via file manager.
