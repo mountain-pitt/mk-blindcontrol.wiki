@@ -33,6 +33,9 @@ Openhab Auto Discovery Auto generation for Openhab platform. See note below for 
   ![Screenshot 2022-09-01 at 08-32-18 File MK-BlindControl](https://user-images.githubusercontent.com/47653761/187796683-466d3955-68dd-4368-ba30-7e331b54637a.png) 
  # FIRMWARE UPGRADE
 
+![firmware](https://user-images.githubusercontent.com/47653761/187836701-9e7ceb7f-b915-4d84-b78c-91344df88116.png)
+
+
     MANUAL User Downloads from Repository and uploads via file manager.
 
     AUTO Automatically Download and install via OTA Server as setup in configuration OTAAuto path. Manual Reboot required.
@@ -49,11 +52,17 @@ Openhab Auto Discovery Auto generation for Openhab platform. See note below for 
 
    **LIMIT SET** Set Open and Closed Limits via GUI slider.
 
+![limitset](https://user-images.githubusercontent.com/47653761/187836740-9aab2203-d5aa-4dce-a22f-c02f7614139b.png)
+
    **SAVE** Save settings, and also force publish Auto Discovery if enabled.
 
    **FILE MANAGER**. Upload and download config files and device state data files.
 
+![filemanager](https://user-images.githubusercontent.com/47653761/187836765-34710fd9-3536-47f6-ae91-480da633afe3.png)
+
    **SETUP** Configure settings such as MQTT topic, Controller Name, Speed, Swing direction etc.
+
+![setup](https://user-images.githubusercontent.com/47653761/187836800-716cbbd8-86c3-4d3d-b48d-7550991f1b43.png)
 
 # CONFIGURATION
 
