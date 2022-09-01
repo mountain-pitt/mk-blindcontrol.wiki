@@ -213,6 +213,9 @@ device_class = "blind";
 # OPENHAB basic discovery
 
 ![openhabdiscovery](https://user-images.githubusercontent.com/47653761/187838947-97046a63-d4f8-4565-a7c5-d6688c54ca45.png)
+Openhab is based on sitemaps so you need to manually configure sitemap. see examples
+
+![openhabsitemap](https://user-images.githubusercontent.com/47653761/187839806-346487ab-7677-43ec-b1ee-a5df97107998.png)
 
 # TIPS
 
