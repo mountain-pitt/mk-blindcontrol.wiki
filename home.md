@@ -230,3 +230,5 @@ http://mqtt-explorer.com/    used to edit MQTT Data Base
 # Remote Button Modification
 ![resistoradd](https://user-images.githubusercontent.com/47653761/187793431-e407ddaf-dbf2-4c06-8009-b5d5ac828fbd.jpg) ![button](https://user-images.githubusercontent.com/47653761/187793456-a14878d1-4eaf-4775-a4c1-d67a0010d0d8.jpg)
 ![switchtail](https://user-images.githubusercontent.com/47653761/187793652-f43c8762-08cd-471a-ad4d-d65d5cc25dd1.jpg)
+
+# Two blind Control from single controller board Modification
