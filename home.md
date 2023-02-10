@@ -232,3 +232,6 @@ http://mqtt-explorer.com/    used to edit MQTT Data Base
 ![switchtail](https://user-images.githubusercontent.com/47653761/187793652-f43c8762-08cd-471a-ad4d-d65d5cc25dd1.jpg)
 
 # Two blind Control from single controller board Modification
+
+![image](https://user-images.githubusercontent.com/47653761/218038746-9e83b9cb-3f9b-4bd6-8864-a209327b0bef.png)
+
