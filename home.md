@@ -236,7 +236,15 @@ http://mqtt-explorer.com/    used to edit MQTT Data Base
 The firmware has been modified to control 2 servo motors from independent Data lines instead of one.
 This does require a modification to the circuit board   by soldering the control wire to a pin on the ESP chip as follows 
 
+
+GPIO 13 aka D7 already part of PCB
+GPIO 14 aka D5 requires solder connection to this PIN on ESP chip on Matt’s PCB
+
+The positive and Negative are connected to the existing terminals for servo 
  
 
 ![image](https://user-images.githubusercontent.com/47653761/218038746-9e83b9cb-3f9b-4bd6-8864-a209327b0bef.png)
+
+Note:- the second servo mirrors the first in movement it is a slave ONLY and can not be adjusted separately.
+Manual physical trim adjustments is required to obtain Symmetry. 
 
