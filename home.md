@@ -233,5 +233,10 @@ http://mqtt-explorer.com/    used to edit MQTT Data Base
 
 # Two blind Control from single controller board Modification
 
+The firmware has been modified to control 2 servo motors from independent Data lines instead of one.
+This does require a modification to the circuit board   by soldering the control wire to a pin on the ESP chip as follows 
+
+ 
+
 ![image](https://user-images.githubusercontent.com/47653761/218038746-9e83b9cb-3f9b-4bd6-8864-a209327b0bef.png)
 
