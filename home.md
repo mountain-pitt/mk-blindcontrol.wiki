@@ -15,9 +15,9 @@ For Installation and supply of kits including videos visit [MK SMARTHOUSE](https
 
  **AUTO OTA UPGRADE**. Initiate global or individual firmware upgrade command via MQTT option to all devices.
 
- **FIRMWARE Check** for firmware updates available from Repository Server.
+  **BUTTON** Provision for external push button control for multi function. Open/close, set to Defined and Reset. Requires easy modification to PCB and option enabled in GUI.
 
- **BUTTON** Provision for external push button control for multi function. Open/close, set to 50% and reset. Requires easy modification to PCB and option enabled in GUI.
+**MQTT Remote Button** Remote Button control via MQTT commands. single press cycles through OPEN, DEFINED and CLOSED positions.
 
  **BATTERY SYSTEM** Provision for Battery/Solar operation with battery monitoring. Requires hardware modification and option enabled in GUI. 
 
@@ -40,9 +40,7 @@ Openhab Auto Discovery Auto generation for Openhab platform. See note below for 
 
     AUTO Automatically Download and install via OTA Server as setup in configuration OTAAuto path. Manual Reboot required.
 
-    CHECK Connects to Repository Server for latest release and advises of installed version, release version and upgrade impact.
-
-   **REBOOT** Restart controller via GUI .
+       **REBOOT** Restart controller via GUI .
 
    **RESET** Erase all settings, formats file system, restarts into AP setup mode.  Password =  password . (or password you changed to) .
               Username = admin.
@@ -86,7 +84,7 @@ Openhab Auto Discovery Auto generation for Openhab platform. See note below for 
 
   Admin Password to access certain functions that are protected. Default is password. Can be changed in setup.
 
- OTAAuto path URL path to firmware mk-blindcontrol.bin can be your own OTA Server or REPO Server. http://mountaineagle-technologies.com.au/tasmota/mk-blindcontrol.bin
+ OTAAuto path URL path to firmware mk-blindcontrol.bin can be your own OTA Server.
 
   Blind Speed blind opens and closes, SLOW or FAST.
 
@@ -97,6 +95,8 @@ Openhab Auto Discovery Auto generation for Openhab platform. See note below for 
     Open Limit Open limit set position.
 
     Closed Limit Closed limit set position.
+    Defined Limit Set.  Can preset used to set say at 45 degrees etc. or 1/2 open
+
 
     Weight Slip Correction Blind will go from closed state to open before repositioning to intermediate range between 40 and 60 percent open. This is due to mechanical slip during weight transfer in this range. Default is on. Off will give incorrect positioning. Eg 45 degrees would be 60-70 degrees.
 
